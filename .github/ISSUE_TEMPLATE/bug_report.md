@@ -15,7 +15,9 @@ If you have questions about developing extensions to Kamailio or its existing C 
 
   * https://lists.kamailio.org/mailman3/postorius/lists/sr-dev.lists.kamailio.org/
 
-Please try to fill this template as much as possible for any issue. It helps the developers to troubleshoot the issue.
+Keep the report short. Most issues need only the Description section: what is wrong and in which version, in a few sentences. If the issue can be described in one line, e.g., a fix that was not backported to a stable branch, write that line and delete all the other sections.
+
+Use the other sections only for the collected troubleshooting data (e.g., log messages, gdb backtraces, pcaps) that the developers need to locate the problem. Do not add code analysis, test result tables or design proposals unless a developer asks for them.
 
 Replace sensitive information before you post it. For example, replace passwords in modparams with `xyz`, and replace each IP address with a token such as `a.b.c.d` or `f.g.h.j`.
 
