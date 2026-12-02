@@ -256,6 +256,8 @@ A registered developer can remove the labels and reopen a closed item. Other con
 
 Use GitHub issues for bugs in the code and for feature requests. Fill in the [bug report template](ISSUE_TEMPLATE/bug_report.md) or the [feature request template](ISSUE_TEMPLATE/feature_request.md). Those templates list what to include. Ask questions about using or configuring Kamailio on the [sr-users mailing list](https://lists.kamailio.org/mailman3/postorius/lists/sr-users.lists.kamailio.org/). Report security issues as described in [SECURITY.md](../SECURITY.md).
 
+Keep the description short. A few sentences are usually enough, and one sentence is enough for a simple case, such as a fix that was not backported to a stable branch.
+
 Replace sensitive information before you post it. For example, replace passwords in modparams with `xyz`, and replace each IP address with a token such as `a.b.c.d` or `f.g.h.j`. The stale and expired rules in [Keep the pull request active](#keep-the-pull-request-active) apply to issues too.
 
 ## Commit with developer access
